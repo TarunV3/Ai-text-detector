@@ -35,7 +35,7 @@ const prompt = ai.definePrompt({
   output: {schema: DetectAIGenerationOutputSchema},
   prompt: `You are an expert in distinguishing between human-written and AI-generated text. Analyze the following input and determine its origin.
 
-Your response must be a JSON object that strictly adheres to the provided output schema.
+Your response must be a JSON object that strictly adheres to the provided output schema. Do not include any extra text or formatting.
 
 Input:
 \`\`\`
